@@ -1,0 +1,157 @@
+{
+  "githubUsername": "BRKE123",
+  "name": "ADIN SHAN T",
+  "role": "Cybersecurity learner building security tools, developer utilities and cinematic web experiences.",
+  "location": "Kozhikode, Kerala, India",
+  "accent": "#E1141A",
+  "photo": "assets/avatar.png",
+  "avatar": { "grid": 56, "crop": { "left": 88, "top": 105, "width": 356, "height": 356 }, "circle": true },
+  "font": "assets/JetBrainsMono-Regular.ttf",
+  "about": [
+    {
+      "message": "Building security-focused developer tools and refining my GitHub profile",
+      "date": "2026-12-15"
+    },
+    {
+      "message": "Learning SOC workflows, detection engineering and practical threat analysis",
+      "date": "2026-12-08"
+    },
+    {
+      "message": "Shipped BRKE Live Wallpaper and expanded my Linux desktop tooling",
+      "date": "2026-11-15"
+    },
+    {
+      "message": "Started building and learning in public",
+      "date": "2024-01-01"
+    }
+  ],
+  "stack": [
+    "Linux",
+    "Kali Linux",
+    "Python",
+    "JavaScript",
+    "Node.js",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Docker",
+    "Git",
+    "GitHub Actions",
+    "Kotlin",
+    "ESP32",
+    "PlatformIO",
+    "Wireshark"
+  ],
+  "projects": [
+    {
+      "name": "one-time-secure-notes",
+      "url": "https://github.com/BRKE123/one-time-secure-notes",
+      "description": "Client-side AES-256-GCM notes with one-time retrieval and disposable sharing links.",
+      "language": "TypeScript",
+      "tags": [
+        "Encryption",
+        "Next.js",
+        "Privacy"
+      ]
+    },
+    {
+      "name": "ghostproof",
+      "url": "https://github.com/BRKE123/ghostproof",
+      "description": "Browser-based digital evidence analysis with SHA-256 hashes and timeline checks.",
+      "language": "JavaScript",
+      "tags": [
+        "Forensics",
+        "Web Crypto",
+        "Privacy"
+      ]
+    },
+    {
+      "name": "adin-portfolio",
+      "url": "https://github.com/BRKE123/adin-portfolio",
+      "description": "A cybersecurity portfolio documenting hands-on projects, CTFs and technical learning.",
+      "language": "JavaScript",
+      "tags": [
+        "Portfolio",
+        "Cybersecurity",
+        "Web"
+      ]
+    },
+    {
+      "name": "Endpoint-Hunter",
+      "url": "https://github.com/BRKE123/Endpoint-Hunter",
+      "description": "A Linux-focused endpoint reconnaissance dashboard with setup and analysis tooling.",
+      "language": "Python",
+      "tags": [
+        "Recon",
+        "Kali Linux",
+        "Security"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/coding.stella",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/BRKE123",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/your-linkedin-handle/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:your-email@example.com",
+      "icon": "mail"
+    }
+  ],
+  "sampleData": {
+    "stats": {
+      "commits": 128,
+      "pullRequests": 12,
+      "issues": 8,
+      "stars": 24,
+      "repos": 9
+    },
+    "languages": [
+      {
+        "name": "Python",
+        "percent": 34,
+        "color": "#3572A5"
+      },
+      {
+        "name": "TypeScript",
+        "percent": 26,
+        "color": "#3178C6"
+      },
+      {
+        "name": "JavaScript",
+        "percent": 18,
+        "color": "#F1E05A"
+      },
+      {
+        "name": "Kotlin",
+        "percent": 12,
+        "color": "#A97BFF"
+      },
+      {
+        "name": "Shell",
+        "percent": 10,
+        "color": "#89E051"
+      }
+    ],
+    "streak": {
+      "total": 142,
+      "current": 4,
+      "longest": 19,
+      "longestStart": "2026-10-02",
+      "longestEnd": "2026-10-20"
+    }
+  }
+}
